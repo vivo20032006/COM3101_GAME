@@ -1,0 +1,30 @@
+# Simplified Monopoly – Hong Kong Edition
+# Format: slotNumber,slotName,landPrice
+# landPrice = 0 means non-purchasable
+#
+# Geography order: New Territories (cheap) → Kowloon → HK Island (expensive)
+
+0,GO,0
+1,Yuen Long,60
+2,Tin Shui Wai,80
+3,Tuen Mun,100
+4,Tsuen Wan,100
+5,Kwai Chung,120
+6,Sha Tin,140
+7,Tai Po,140
+8,Fanling,160
+9,Sheung Shui,180
+10,Ma On Shan,180
+11,Tseung Kwan O,200
+12,Kowloon City,220
+13,Wong Tai Sin,220
+14,Sham Shui Po,240
+15,Mong Kok,260
+16,Yau Ma Tei,260
+17,Jordan,280
+18,Tsim Sha Tsui,300
+19,Wan Chai,300
+20,Causeway Bay,320
+21,Admiralty,350
+22,Central,400
+23,Free Rest,0
